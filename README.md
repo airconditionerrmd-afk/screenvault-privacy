@@ -1,45 +1,39 @@
 # Privacy Policy for ScreenVault AI
 
-**Effective Date:** December 4, 2026  
+**Effective Date:** December 7, 2026  
 **Developer:** Dan Furtună  
 **Contact Email:** airconditionerr.md@gmail.com  
 
 ## 1. Overview
-ScreenVault AI ("we," "our," or "the App") is built with a strict privacy-first architecture. All screenshot scanning, text recognition, QR/barcode detection, and categorization happen **100% offline and locally on your iPhone**. We do not operate external servers, we do not require user accounts, and we never upload, transmit, or store your photos or personal data in the cloud.
+ScreenVault AI ("we," "our," or "the App") is built with a strict privacy-first architecture. All screenshot scanning, text recognition, QR/barcode detection, and categorization happen **100% offline and locally on your iPhone**. We do not operate external content servers, we do not require user accounts, and we never upload, transmit, or store your photos or screenshot contents in the cloud.
 
 ## 2. Information We Do Not Collect
 ScreenVault AI does **not** collect, transmit, sell, or share:
 - Your photos, screenshots, or image files
 - Extracted text (OCR), QR codes, receipts, financial details, or passwords
-- Personal identifiers (name, email address, phone number, or device advertising IDs)
-- Usage analytics, crash telemetry, or third-party tracking data
+- Your name, email address, phone number, or Apple ID credentials
 
 ## 3. Photo Library Permissions
 To perform its core features, ScreenVault AI requests access to your iPhone Photo Library:
 - **Read Access:** Used exclusively on-device via Apple's native `Photos` and `Vision` frameworks to scan your Screenshots album and organize items into categories (such as QR passes, receipts, codes, and expired clutter).
-- **Modify & Write Access:** Used solely when you explicitly choose to hide sensitive screenshots in your iPhone's system Hidden album, save a redacted image, or delete screenshots you have selected for cleanup.
+- **Modify & Write Access:** Used solely when you explicitly choose to delete screenshots you have selected for cleanup or save a redacted image.
 
 All visual and text processing stays entirely inside your device's local memory and storage.
 
-## 4. Local Notifications
-If you enable reminders for expiring passes or screenshot cleanup, notifications are scheduled locally on your iPhone using Apple's native `UserNotifications` framework. No push notification tokens or device data are sent to external servers.
+## 4. Subscriptions & Attribution Services
+- **In-App Purchases (Apple StoreKit & RevenueCat):** ScreenVault AI uses RevenueCat solely to validate anonymous App Store subscription receipts and unlock Pro entitlements across devices. No personal identity or screenshot data is shared with RevenueCat.
+- **Install Attribution (AppLovin & Apple SKAdNetwork):** With your permission via Apple's App Tracking Transparency prompt (or privacy-preserving SKAdNetwork), anonymous install and subscription conversion signals are used to measure advertising campaign effectiveness. You can revoke tracking permissions at any time in **iOS Settings → Privacy & Security → Tracking**.
 
-## 5. In-App Purchases and Subscriptions
-ScreenVault AI offers optional Pro features through auto-renewable subscriptions (Weekly and Yearly plans, including an introductory free trial for eligible users) and a one-time Lifetime purchase. All payments, free trials, renewals, and cancellations are processed directly by Apple through the App Store and StoreKit. We never receive or have access to your credit card details, billing address, or Apple ID credentials.
+## 5. Local Notifications
+If you enable reminders for expiring passes, return windows, or trial check-ins, notifications are scheduled locally on your iPhone using Apple's native `UserNotifications` framework.
 
-## 6. Third-Party Services
-ScreenVault AI contains no third-party advertising SDKs, analytics trackers, or external AI cloud APIs. The only external service interaction occurs directly between your iPhone and Apple's App Store infrastructure to verify In-App Purchase entitlements.
-
-## 7. Children's Privacy
+## 6. Children's Privacy
 ScreenVault AI does not knowingly collect any personal information from anyone, including children under the age of 13.
 
-## 8. Your Privacy Rights (GDPR & CCPA)
-Because ScreenVault AI does not collect or store any personal data on external servers, you retain complete control over all information processed by the App directly on your iPhone. Uninstalling the App immediately removes all local index data created by ScreenVault AI.
+## 7. Your Privacy Rights (GDPR & CCPA)
+Because ScreenVault AI never uploads your photos or OCR contents to external servers, you retain complete control over all processed information directly on your iPhone. Uninstalling the App immediately removes all local index data created by ScreenVault AI.
 
-## 9. Changes to This Privacy Policy
-We may update this Privacy Policy if new features are added to the App. Any updates will be published on this page with an updated effective date.
-
-## 10. Contact Us
+## 8. Contact Us
 If you have any questions about this Privacy Policy or ScreenVault AI, please contact:  
 **Dan Furtună**  
 Email: airconditionerr.md@gmail.com
