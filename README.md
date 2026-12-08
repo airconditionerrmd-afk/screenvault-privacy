@@ -20,7 +20,7 @@ Except for the anonymous technical attribution and purchase validation signals d
 
 To perform its core features, ScreenVault AI requests access to your iPhone Photo Library:
 
-- **Read Access:** Used exclusively on-device via Apple's native Photos and Vision frameworks to scan your Screenshots album and organize items into categories (such as QR passes, receipts, codes, and expired clutter).
+- **Read Access:** Used exclusively on-device via Apple's native `Photos` and `Vision` frameworks to scan your Screenshots album and organize items into categories (such as QR passes, receipts, codes, and expired clutter).
 - **Modify & Write Access:** Used solely when you explicitly choose to delete screenshots you have selected for cleanup or save a redacted image back to your library.
 
 All visual and text processing remains inside your device's local memory and storage.
@@ -34,7 +34,7 @@ To manage Pro subscriptions and measure app install campaigns, ScreenVault AI in
 
 ## 5. Local Notifications
 
-If you enable reminders for return windows or trial check-ins, notifications are scheduled locally on your iPhone using Apple's native UserNotifications framework. No notification content is sent to external servers.
+If you enable reminders for return windows or trial check-ins, notifications are scheduled locally on your iPhone using Apple's native `UserNotifications` framework. No notification content is sent to external servers.
 
 ## 6. Children's Privacy
 
